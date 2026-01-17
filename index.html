@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>John Ruelo | Junior Developer</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #0f172a;
+      color: #e5e7eb;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #020617, #1e293b);
+      padding: 3rem 1.5rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.3rem;
+    }
+
+    header p {
+      color: #94a3b8;
+      margin-top: 0.5rem;
+    }
+
+    section {
+      padding: 2rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      border-bottom: 2px solid #1e293b;
+      padding-bottom: 0.5rem;
+      margin-bottom: 1.2rem;
+    }
+
+    /* Floating Info Cards */
+    .floating-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.2rem;
+      margin-top: -3rem;
+      padding: 0 1.5rem;
+    }
+
+    .float-card {
+      background: #020617;
+      padding: 1.4rem;
+      border-radius: 14px;
+      box-shadow: 0 12px 25px rgba(0,0,0,0.4);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      text-align: center;
+    }
+
+    .float-card:hover {
+      transform: translateY(-10px) scale(1.03);
+      box-shadow: 0 20px 40px rgba(56,189,248,0.25);
+    }
+
+    .float-card h3 {
+      margin-top: 0;
+      margin-bottom: 0.3rem;
+      color: #38bdf8;
+    }
+
+    .float-card p {
+      margin: 0;
+      font-size: 0.95rem;
+      color: #cbd5f5;
+    }
+
+    .skills span {
+      display: inline-block;
+      background: #1e293b;
+      padding: 0.45rem 0.75rem;
+      border-radius: 8px;
+      margin: 0.35rem;
+      font-size: 0.9rem;
+      transition: 0.3s ease;
+    }
+
+    .skills span:hover {
+      background: #38bdf8;
+      color: #020617;
+      transform: translateY(-4px);
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.3rem;
+    }
+
+    .card {
+      background: #020617;
+      padding: 1.3rem;
+      border-radius: 14px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.35);
+      transition: 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-8px) scale(1.02);
+      box-shadow: 0 18px 35px rgba(56,189,248,0.25);
+    }
+
+    .card h3 {
+      margin-top: 0;
+    }
+
+    .card a {
+      color: #38bdf8;
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 1.2rem;
+      padding: 0.65rem 1.2rem;
+      background: #38bdf8;
+      color: #020617;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s ease;
+    }
+
+    .btn:hover {
+      background: #7dd3fc;
+      transform: translateY(-3px);
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.6rem;
+      background: #020617;
+      color: #94a3b8;
+      font-size: 0.9rem;
+      margin-top: 3rem;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>John Ruelo</h1>
+  <p>Junior Developer • Beginner Programmer • Fast Learner</p>
+  <a href="#contact" class="btn">Hire Me</a>
+</header>
+
+<!-- Floating Info Section -->
+<div class="floating-container">
+  <div class="float-card">
+    <h3>🧠 Skills</h3>
+    <p>HTML, CSS, JavaScript, Python, Git</p>
+  </div>
+  <div class="float-card">
+    <h3>🚀 Focus</h3>
+    <p>Web Development & Problem Solving</p>
+  </div>
+  <div class="float-card">
+    <h3>📍 Location</h3>
+    <p>Philippines — Open to Remote</p>
+  </div>
+  <div class="float-card">
+    <h3>📧 Contact</h3>
+    <p>your@email.com</p>
+  </div>
+</div>
+
+<section>
+  <h2>About Me</h2>
+  <p>
+    I am an aspiring developer with strong interest in coding and problem-solving. While I am still at a beginner level, I consistently practice by building small projects and improving my skills every day. I am highly motivated, easy to train, and eager to contribute to real-world development teams.
+  </p>
+</section>
+
+<section>
+  <h2>Skills</h2>
+  <div class="skills">
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>JavaScript</span>
+    <span>Python</span>
+    <span>Git & GitHub</span>
+    <span>Responsive Design</span>
+    <span>Problem Solving</span>
+  </div>
+</section>
+
+<section>
+  <h2>Projects</h2>
+  <div class="projects">
+
+    <div class="card">
+      <h3>To-Do List App</h3>
+      <p>A simple task manager app that allows users to add, delete, and save tasks using local storage.</p>
+      <a href="#">View Code</a>
+    </div>
+
+    <div class="card">
+      <h3>Calculator App</h3>
+      <p>A responsive calculator built using HTML, CSS, and JavaScript with clean UI and logic.</p>
+      <a href="#">View Code</a>
+    </div>
+
+    <div class="card">
+      <h3>Portfolio Website</h3>
+      <p>This personal portfolio website built from scratch to showcase my skills and projects.</p>
+      <a href="#">View Code</a>
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <h2>Education & Learning</h2>
+  <p>
+    Self-taught developer using online resources, tutorials, and hands-on projects. Currently learning advanced JavaScript and backend fundamentals.
+  </p>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Email: johnruelo022@gmail.com</p>
+  <p>GitHub: github.com/JRuelo</p>
+  <p>Location: Philippines</p>
+</section>
+
+<footer>
+  © 2026 John Ruelo — Junior Developer Portfolio
+</footer>
+
+</body>
+</html>
